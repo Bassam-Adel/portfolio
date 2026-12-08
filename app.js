@@ -631,7 +631,9 @@ function openProjectModal(projectId) {
     }
 
     renderCaseGallery();
-    document.getElementById('case-modal').classList.add('open');
+    const modal = document.getElementById('case-modal');
+    modal.querySelector('.modal-body-scroll').scrollTop = 0;
+    modal.classList.add('open');
 }
 
 function renderCaseGallery() {
