@@ -9,13 +9,12 @@ const PROJECTS = [
         summary: 'الموقع الرسمي ومنصة الخدمات لشركة DeCode المتخصصة في تطوير المواقع، الأنظمة الذكية، الهويات البصرية، وإدارة السوشيال ميديا.',
         tech: ['HTML5 / CSS3', 'JavaScript', 'Node.js / Express', 'PostgreSQL', 'Vercel'],
         liveUrl: 'https://decode-egypt.vercel.app/',
-        previewUrl: 'https://decode-egypt.vercel.app/',
         coverFit: 'cover',
         images: [
-            { src: 'assets/projects/decode-hero.png', caption: 'الواجهة الرئيسية التفاعلية بخلفية شبكة عصبية VFX' },
-            { src: 'assets/projects/decode-about.png', caption: 'قسم التعريف بالخدمات والمهارات التقنية' },
-            { src: 'assets/brand/decode-banner.jpg', caption: 'الهوية البصرية الرسمية لمنصة DeCode' },
-            { src: 'assets/projects/decode-preview.jpg', caption: 'بطاقة العرض والمعاينة الرسمية للشركة' }
+            { src: 'assets/projects/decode-website-home.png', caption: 'الواجهة الرئيسية لموقع شركة DeCode' },
+            { src: 'assets/projects/decode-website-about.png', caption: 'قسم من نحن في موقع DeCode' },
+            { src: 'assets/projects/decode-website-services.png', caption: 'قسم الخدمات التي تقدمها شركة DeCode' },
+            { src: 'assets/projects/decode-website-portfolio.png', caption: 'معرض أعمال موقع شركة DeCode' }
         ],
         features: [
             'واجهة تفاعلية ثنائية اللغة (عربي / إنجليزي) بتصميم Dark Glassmorphism',
