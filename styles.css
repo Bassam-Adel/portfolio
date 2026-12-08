@@ -175,6 +175,23 @@ nav {
     color: #04070f;
 }
 
+.language-toggle {
+    min-width: 44px;
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--border-neon);
+    background: var(--bg-surface);
+    color: #fff;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.language-toggle:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
 .menu-toggle {
     display: none;
     background: var(--bg-surface);

@@ -339,6 +339,7 @@ let activeProject = null;
 let activeImageIndex = 0;
 
 document.addEventListener('DOMContentLoaded', () => {
+    setupLanguage();
     renderFilters();
     renderProjects('all');
     renderCertificates();
@@ -348,6 +349,102 @@ document.addEventListener('DOMContentLoaded', () => {
     setupParticles();
     setupKeyboardNav();
 });
+
+const TRANSLATIONS = {
+    ar: {
+        navAbout: 'نبذة عني', navPortfolio: 'معرض الأعمال', navSkills: 'المهارات', navExperience: 'الخبرات',
+        navCredentials: 'الشهادات', navContact: 'تواصل معي', navCv: '📄 السيرة الذاتية PDF',
+        heroTitle: 'مطور برمجيات ومصمم مؤثرات بصرية',
+        heroText: 'مطور برمجيات متخصص في بناء الأنظمة المتكاملة (Web, Desktop ERP/POS, Electron) ودمج الحلول الذكية في التطبيقات، مع خبرة عملية في إدارة البنية التقنية وإنتاج المؤثرات البصرية وتصميم التجربة البصرية.',
+        heroPortfolio: '🚀 استكشف معرض الأعمال', heroCv: '📄 عرض وحفظ السيرة الذاتية PDF', heroWhatsapp: '💬 تواصل واتساب',
+        stat1: 'مشروعاً ونظاماً برمجياً منفذاً', stat2: 'بناء الوكلاء الأذكياء وربط APIs', stat3: 'أنظمة ERP/POS وتطبيقات Full-Stack', stat4: 'مؤثرات بصرية وتجربة مستخدم راقية',
+        aboutTitle: '👨‍💻 نبذة عني (About Me)', aboutSub: 'الجمع بين الهندسة البرمجية المتينة، التقنيات الحديثة، والإخراج البصري الاحترافي.',
+        metaLocationLabel: '📍 الموقع', metaLocation: 'كفر الزيات، الغربية، مصر',
+        metaWorkLabel: '💼 نظام العمل', metaWork: 'حضوري أو عن بُعد (Remote)',
+        metaDegreeLabel: '🎓 المؤهل', metaDegree: 'بكالوريوس نظم المعلومات (MIS)',
+        metaMilitaryLabel: '🛡️ التجنيد', metaMilitary: 'أدى الخدمة العسكرية بالكامل ✅',
+        metaLanguagesLabel: '🗣️ اللغات', metaLanguages: 'العربية (أم) • الإنجليزية (جيد جداً)',
+        portfolioTitle: '💼 معرض الأعمال والمشاريع المنفذة', portfolioSub: 'اضغط على أي مشروع لاستعراض معرض الصور الكامل والتفاصيل التقنية أو المعاينة الحية.',
+        skillsTitle: '⚡ المهارات التقنية وأدوات التطوير', skillsSub: 'مجموعة متكاملة من تقنيات تطوير الويب، سطح المكتب، البرمجيات، والإنتاج البصري.',
+        experienceTitle: '🏢 الخبرات العملية', credentialsTitle: '🎓 المؤهل الدراسي والشهادات',
+        skillAi: '🤖 الذكاء الاصطناعي (AI & Agents)', skillWeb: '🌐 تطوير الويب وقواعد البيانات',
+        skillDesktop: '💻 تطبيقات سطح المكتب والأنظمة', skillVfx: '🎬 المؤثرات البصرية والجرافيك (VFX)',
+        exp1Title: 'مؤسس ومطور برمجيات — دي كود (DeCode)', exp1Sub: 'شركة برمجيات وتصميم وتدريب | مستمر',
+        exp1Text: 'قيادة تطوير مواقع الويب، تطبيقات سطح المكتب (ERP/POS/Medical)، أنظمة الأتمتة والذكاء الاصطناعي، وإنتاج الحملات الإعلانية والمؤثرات البصرية.',
+        exp2Title: 'مدير تكنولوجيا المعلومات (IT Manager)', exp2Sub: 'المعهد العالي للعلوم التجارية بالمحلة الكبرى | لمدة سنة',
+        exp2Text: 'إدارة البنية التحتية التقنية والشبكات، والمساهمة في تطوير الموقع الرسمي للمعهد (hics.edu.eg) والخدمات الرقمية ونتائج الطلاب.',
+        exp3Title: 'مصمم جرافيك ومونتاج (Graphic & Motion Designer)', exp3Sub: 'Mohsen Agency — المحلة الكبرى | لمدة سنتين',
+        exp3Text: 'تصميم الهويات البصرية، إعلانات السوشيال ميديا، وتحرير الفيديوهات الترويجية والمؤثرات البصرية للعلامات التجارية.',
+        footerTitle: 'جاهز للمشاركة في بناء مشاريعكم القادمة', footerLocation: 'كفر الزيات، محافظة الغربية، مصر — متاح للعمل الحضوري أو عن بُعد (Remote)'
+    },
+    en: {
+        navAbout: 'About', navPortfolio: 'Portfolio', navSkills: 'Skills', navExperience: 'Experience',
+        navCredentials: 'Credentials', navContact: 'Contact', navCv: '📄 CV PDF',
+        heroTitle: 'Software Developer & Visual Effects Designer',
+        heroText: 'A software developer specializing in integrated systems (Web, Desktop ERP/POS, Electron) and smart application solutions, with practical experience in technical infrastructure, visual effects, and visual experience design.',
+        heroPortfolio: '🚀 Explore Portfolio', heroCv: '📄 View & Save CV PDF', heroWhatsapp: '💬 WhatsApp',
+        stat1: 'Delivered projects and software systems', stat2: 'AI agents and API integration', stat3: 'ERP/POS systems and Full-Stack apps', stat4: 'Visual effects and polished UX',
+        aboutTitle: '👨‍💻 About Me', aboutSub: 'A combination of robust software engineering, modern technologies, and professional visual production.',
+        metaLocationLabel: '📍 Location', metaLocation: 'Kafr El-Zayat, Gharbia, Egypt',
+        metaWorkLabel: '💼 Work Mode', metaWork: 'On-site or Remote',
+        metaDegreeLabel: '🎓 Degree', metaDegree: 'Bachelor of Management Information Systems (MIS)',
+        metaMilitaryLabel: '🛡️ Military Service', metaMilitary: 'Completed ✅',
+        metaLanguagesLabel: '🗣️ Languages', metaLanguages: 'Arabic (Native) • English (Very Good)',
+        portfolioTitle: '💼 Portfolio & Projects', portfolioSub: 'Click any project to explore its full gallery, technical details, or live preview.',
+        skillsTitle: '⚡ Technical Skills & Development Tools', skillsSub: 'A complete set of skills across web, desktop, software development, and visual production.',
+        experienceTitle: '🏢 Professional Experience', credentialsTitle: '🎓 Education & Certifications',
+        skillAi: '🤖 AI & Agents', skillWeb: '🌐 Web Development & Databases',
+        skillDesktop: '💻 Desktop Applications & Systems', skillVfx: '🎬 Visual Effects & Graphic Design',
+        exp1Title: 'Founder & Software Developer — DeCode', exp1Sub: 'Software, design and training company | Present',
+        exp1Text: 'Leading web development, desktop applications (ERP/POS/Medical), automation and AI systems, advertising campaigns, and visual effects.',
+        exp2Title: 'IT Manager', exp2Sub: 'Higher Institute of Commercial Sciences, El-Mahalla | 1 year',
+        exp2Text: 'Managed technical infrastructure and networks, and contributed to the institute website (hics.edu.eg), digital services, and student results.',
+        exp3Title: 'Graphic & Motion Designer', exp3Sub: 'Mohsen Agency — El-Mahalla | 2 years',
+        exp3Text: 'Designed brand identities, social media advertising, promotional videos, and visual effects.',
+        footerTitle: 'Ready to build your next project', footerLocation: 'Kafr El-Zayat, Gharbia, Egypt — Available for on-site or remote work'
+    }
+};
+
+function setupLanguage() {
+    const saved = localStorage.getItem('portfolio-language');
+    let language = saved === 'en' ? 'en' : 'ar';
+    const button = document.getElementById('language-toggle');
+    if (!button) return;
+
+    const applyLanguage = (next) => {
+        language = next;
+        document.documentElement.lang = next;
+        document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
+        button.textContent = next === 'ar' ? 'EN' : 'AR';
+        button.setAttribute('aria-label', next === 'ar' ? 'Switch to English' : 'التبديل للعربية');
+        localStorage.setItem('portfolio-language', next);
+
+        document.querySelectorAll('[data-i18n]').forEach((element) => {
+            const key = element.dataset.i18n;
+            if (TRANSLATIONS[next][key]) element.textContent = TRANSLATIONS[next][key];
+        });
+
+        if (next === 'en') {
+            Object.assign(FILTER_LABELS, {
+                all: 'All Projects', ai: 'AI & Automation', systems: 'Desktop & ERP Systems',
+                web: 'Web Platforms', decode: 'DeCode Projects', vfx: 'Visual Effects'
+            });
+            document.title = 'Bassam Adel Fattouh | Software Developer & VFX Designer';
+        } else {
+            Object.assign(FILTER_LABELS, {
+                all: 'جميع الأعمال', ai: 'الذكاء الاصطناعي AI', systems: 'أنظمة سطح المكتب و ERP',
+                web: 'مواقع ومنصات ويب', decode: 'منصات وأعمال DeCode', vfx: 'المؤثرات البصرية VFX'
+            });
+            document.title = 'بسام عادل فتوح | مطور برمجيات ومصمم مؤثرات بصرية VFX';
+        }
+
+        renderFilters();
+        renderCertificates();
+    };
+
+    button.addEventListener('click', () => applyLanguage(language === 'ar' ? 'en' : 'ar'));
+    applyLanguage(language);
+}
 
 function setupPersonalPhoto() {
     const img = document.getElementById('profile-photo');

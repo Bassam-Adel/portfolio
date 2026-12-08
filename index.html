@@ -29,50 +29,51 @@
         </a>
 
         <div class="nav-actions">
-            <button class="nav-cv-btn" onclick="openCvModal()">📄 السيرة الذاتية PDF</button>
+            <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">EN</button>
+            <button class="nav-cv-btn" onclick="openCvModal()" data-i18n="navCv">📄 السيرة الذاتية PDF</button>
             <button class="menu-toggle" id="menu-toggle" aria-label="القائمة">☰</button>
         </div>
 
         <ul class="nav-links" id="nav-links">
-            <li><a href="#about">نبذة عني</a></li>
-            <li><a href="#portfolio">معرض الأعمال</a></li>
-            <li><a href="#skills">المهارات</a></li>
-            <li><a href="#experience">الخبرات</a></li>
-            <li><a href="#credentials">الشهادات</a></li>
-            <li><a href="#contact">تواصل معي</a></li>
+            <li><a href="#about" data-i18n="navAbout">نبذة عني</a></li>
+            <li><a href="#portfolio" data-i18n="navPortfolio">معرض الأعمال</a></li>
+            <li><a href="#skills" data-i18n="navSkills">المهارات</a></li>
+            <li><a href="#experience" data-i18n="navExperience">الخبرات</a></li>
+            <li><a href="#credentials" data-i18n="navCredentials">الشهادات</a></li>
+            <li><a href="#contact" data-i18n="navContact">تواصل معي</a></li>
         </ul>
     </nav>
 
     <!-- Hero -->
     <header class="hero container">
-        <h1>بسام عادل فتوح <br><span class="vfx-gradient-text">مطور برمجيات ومصمم مؤثرات بصرية</span></h1>
+        <h1>بسام عادل فتوح <br><span class="vfx-gradient-text" data-i18n="heroTitle">مطور برمجيات ومصمم مؤثرات بصرية</span></h1>
         <div class="hero-roles">Full-Stack Web • .NET / Python Desktop • VFX &amp; Motion Design</div>
-        <p>
+        <p data-i18n="heroText">
             مطور برمجيات متخصص في بناء الأنظمة المتكاملة (Web, Desktop ERP/POS, Electron) ودمج الحلول الذكية
             في التطبيقات، مع خبرة عملية في إدارة البنية التقنية وإنتاج المؤثرات البصرية وتصميم التجربة البصرية.
         </p>
         <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-neon">🚀 استكشف معرض الأعمال</a>
-            <button onclick="openCvModal()" class="btn btn-glass">📄 عرض وحفظ السيرة الذاتية PDF</button>
-            <a href="https://wa.me/201207120117" target="_blank" rel="noopener noreferrer" class="btn btn-glass">💬 تواصل واتساب</a>
+            <a href="#portfolio" class="btn btn-neon" data-i18n="heroPortfolio">🚀 استكشف معرض الأعمال</a>
+            <button onclick="openCvModal()" class="btn btn-glass" data-i18n="heroCv">📄 عرض وحفظ السيرة الذاتية PDF</button>
+            <a href="https://wa.me/201207120117" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="heroWhatsapp">💬 تواصل واتساب</a>
         </div>
 
         <div class="stats-strip">
             <div class="stat-card">
                 <div class="stat-num">+14</div>
-                <div class="stat-label">مشروعاً ونظاماً برمجياً منفذاً</div>
+                <div class="stat-label" data-i18n="stat1">مشروعاً ونظاماً برمجياً منفذاً</div>
             </div>
             <div class="stat-card">
                 <div class="stat-num">AI &amp; LLM</div>
-                <div class="stat-label">بناء الوكلاء الأذكياء وربط APIs</div>
+                <div class="stat-label" data-i18n="stat2">بناء الوكلاء الأذكياء وربط APIs</div>
             </div>
             <div class="stat-card">
                 <div class="stat-num">.NET &amp; Web</div>
-                <div class="stat-label">أنظمة ERP/POS وتطبيقات Full-Stack</div>
+                <div class="stat-label" data-i18n="stat3">أنظمة ERP/POS وتطبيقات Full-Stack</div>
             </div>
             <div class="stat-card">
                 <div class="stat-num">VFX &amp; UI</div>
-                <div class="stat-label">مؤثرات بصرية وتجربة مستخدم راقية</div>
+                <div class="stat-label" data-i18n="stat4">مؤثرات بصرية وتجربة مستخدم راقية</div>
             </div>
         </div>
     </header>
@@ -80,8 +81,8 @@
     <!-- About Me Section -->
     <section id="about" class="container">
         <div class="section-header">
-            <h2 class="section-title">👨‍💻 نبذة عني (About Me)</h2>
-            <p class="section-sub">الجمع بين الهندسة البرمجية المتينة، أدوات الذكاء الاصطناعي الحديثة، والإخراج البصري الاحترافي.</p>
+            <h2 class="section-title" data-i18n="aboutTitle">👨‍💻 نبذة عني (About Me)</h2>
+            <p class="section-sub" data-i18n="aboutSub">الجمع بين الهندسة البرمجية المتينة، أدوات الذكاء الاصطناعي الحديثة، والإخراج البصري الاحترافي.</p>
         </div>
 
         <div class="about-grid">
@@ -95,11 +96,11 @@
                 <h3>بسام عادل فتوح</h3>
                 <div class="profile-role">Software Developer • VFX Designer • DeCode Founder</div>
                 <ul class="profile-meta-list">
-                    <li><span>📍 الموقع</span><strong>كفر الزيات، الغربية، مصر</strong></li>
-                    <li><span>💼 نظام العمل</span><strong>حضوري أو عن بُعد (Remote)</strong></li>
-                    <li><span>🎓 المؤهل</span><strong>بكالوريوس نظم المعلومات (MIS)</strong></li>
-                    <li><span>🛡️ التجنيد</span><strong>أدى الخدمة العسكرية بالكامل ✅</strong></li>
-                    <li><span>🗣️ اللغات</span><strong>العربية (أم) • الإنجليزية (جيد جداً)</strong></li>
+                    <li><span data-i18n="metaLocationLabel">📍 الموقع</span><strong data-i18n="metaLocation">كفر الزيات، الغربية، مصر</strong></li>
+                    <li><span data-i18n="metaWorkLabel">💼 نظام العمل</span><strong data-i18n="metaWork">حضوري أو عن بُعد (Remote)</strong></li>
+                    <li><span data-i18n="metaDegreeLabel">🎓 المؤهل</span><strong data-i18n="metaDegree">بكالوريوس نظم المعلومات (MIS)</strong></li>
+                    <li><span data-i18n="metaMilitaryLabel">🛡️ التجنيد</span><strong data-i18n="metaMilitary">أدى الخدمة العسكرية بالكامل ✅</strong></li>
+                    <li><span data-i18n="metaLanguagesLabel">🗣️ اللغات</span><strong data-i18n="metaLanguages">العربية (أم) • الإنجليزية (جيد جداً)</strong></li>
                 </ul>
             </aside>
 
@@ -135,8 +136,8 @@
     <!-- Portfolio Section -->
     <section id="portfolio" class="container">
         <div class="section-header">
-            <h2 class="section-title">💼 معرض الأعمال والمشاريع المنفذة</h2>
-            <p class="section-sub">اضغط على أي مشروع لاستعراض معرض الصور الكامل والتفاصيل التقنية أو المعاينة الحية.</p>
+            <h2 class="section-title" data-i18n="portfolioTitle">💼 معرض الأعمال والمشاريع المنفذة</h2>
+            <p class="section-sub" data-i18n="portfolioSub">اضغط على أي مشروع لاستعراض معرض الصور الكامل والتفاصيل التقنية أو المعاينة الحية.</p>
         </div>
 
         <div class="filter-tabs" id="filter-tabs"></div>
@@ -146,13 +147,13 @@
     <!-- Skills Matrix -->
     <section id="skills" class="container">
         <div class="section-header">
-            <h2 class="section-title">⚡ المهارات التقنية وأدوات الذكاء الاصطناعي</h2>
-            <p class="section-sub">مجموعة متكاملة من تقنيات تطوير الويب، سطح المكتب، الذكاء الاصطناعي، والإنتاج البصري.</p>
+            <h2 class="section-title" data-i18n="skillsTitle">⚡ المهارات التقنية وأدوات التطوير</h2>
+            <p class="section-sub" data-i18n="skillsSub">مجموعة متكاملة من تقنيات تطوير الويب، سطح المكتب، البرمجيات، والإنتاج البصري.</p>
         </div>
 
         <div class="skills-matrix">
             <div class="skill-panel">
-                <h3>🤖 الذكاء الاصطناعي (AI &amp; Agents)</h3>
+                <h3 data-i18n="skillAi">🤖 الذكاء الاصطناعي (AI &amp; Agents)</h3>
                 <div class="skill-chips">
                     <span class="skill-chip">Claude Code</span>
                     <span class="skill-chip">Cursor AI</span>
@@ -165,7 +166,7 @@
             </div>
 
             <div class="skill-panel">
-                <h3>🌐 تطوير الويب وقواعد البيانات</h3>
+                <h3 data-i18n="skillWeb">🌐 تطوير الويب وقواعد البيانات</h3>
                 <div class="skill-chips">
                     <span class="skill-chip">HTML5 / CSS3</span>
                     <span class="skill-chip">JavaScript / TypeScript</span>
@@ -178,7 +179,7 @@
             </div>
 
             <div class="skill-panel">
-                <h3>💻 تطبيقات سطح المكتب والأنظمة</h3>
+                <h3 data-i18n="skillDesktop">💻 تطبيقات سطح المكتب والأنظمة</h3>
                 <div class="skill-chips">
                     <span class="skill-chip">C# / .NET 8 &amp; 10</span>
                     <span class="skill-chip">WPF / MVVM</span>
@@ -191,7 +192,7 @@
             </div>
 
             <div class="skill-panel">
-                <h3>🎬 المؤثرات البصرية والجرافيك (VFX)</h3>
+                <h3 data-i18n="skillVfx">🎬 المؤثرات البصرية والجرافيك (VFX)</h3>
                 <div class="skill-chips">
                     <span class="skill-chip">Adobe After Effects</span>
                     <span class="skill-chip">Adobe Premiere Pro</span>
@@ -208,28 +209,28 @@
     <section id="experience" class="container">
         <div class="split-grid">
             <div class="glass-box">
-                <h2 class="section-title" style="font-size: 1.45rem;">🏢 الخبرات العملية</h2>
+                <h2 class="section-title" style="font-size: 1.45rem;" data-i18n="experienceTitle">🏢 الخبرات العملية</h2>
                 <div class="timeline-node">
-                    <h4>مؤسس ومطور برمجيات — دي كود (DeCode)</h4>
-                    <div class="timeline-sub">شركة برمجيات وتصميم وتدريب | مستمر</div>
-                    <p>قيادة تطوير مواقع الويب، تطبيقات سطح المكتب (ERP/POS/Medical)، أنظمة الأتمتة والذكاء الاصطناعي، وإنتاج الحملات الإعلانية والمؤثرات البصرية.</p>
+                    <h4 data-i18n="exp1Title">مؤسس ومطور برمجيات — دي كود (DeCode)</h4>
+                    <div class="timeline-sub" data-i18n="exp1Sub">شركة برمجيات وتصميم وتدريب | مستمر</div>
+                    <p data-i18n="exp1Text">قيادة تطوير مواقع الويب، تطبيقات سطح المكتب (ERP/POS/Medical)، أنظمة الأتمتة والذكاء الاصطناعي، وإنتاج الحملات الإعلانية والمؤثرات البصرية.</p>
                 </div>
 
                 <div class="timeline-node">
-                    <h4>مدير تكنولوجيا المعلومات (IT Manager)</h4>
-                    <div class="timeline-sub">المعهد العالي للعلوم التجارية بالمحلة الكبرى | لمدة سنة</div>
-                    <p>إدارة البنية التحتية التقنية والشبكات، والمساهمة في تطوير الموقع الرسمي للمعهد (hics.edu.eg) والخدمات الرقمية ونتائج الطلاب.</p>
+                    <h4 data-i18n="exp2Title">مدير تكنولوجيا المعلومات (IT Manager)</h4>
+                    <div class="timeline-sub" data-i18n="exp2Sub">المعهد العالي للعلوم التجارية بالمحلة الكبرى | لمدة سنة</div>
+                    <p data-i18n="exp2Text">إدارة البنية التحتية التقنية والشبكات، والمساهمة في تطوير الموقع الرسمي للمعهد (hics.edu.eg) والخدمات الرقمية ونتائج الطلاب.</p>
                 </div>
 
                 <div class="timeline-node">
-                    <h4>مصمم جرافيك ومونتاج (Graphic &amp; Motion Designer)</h4>
-                    <div class="timeline-sub">Mohsen Agency — المحلة الكبرى | لمدة سنتين</div>
-                    <p>تصميم الهويات البصرية، إعلانات السوشيال ميديا، وتحرير الفيديوهات الترويجية والمؤثرات البصرية للعلامات التجارية.</p>
+                    <h4 data-i18n="exp3Title">مصمم جرافيك ومونتاج (Graphic &amp; Motion Designer)</h4>
+                    <div class="timeline-sub" data-i18n="exp3Sub">Mohsen Agency — المحلة الكبرى | لمدة سنتين</div>
+                    <p data-i18n="exp3Text">تصميم الهويات البصرية، إعلانات السوشيال ميديا، وتحرير الفيديوهات الترويجية والمؤثرات البصرية للعلامات التجارية.</p>
                 </div>
             </div>
 
             <div class="glass-box" id="credentials">
-                <h2 class="section-title" style="font-size: 1.45rem;">🎓 المؤهل الدراسي والشهادات</h2>
+                <h2 class="section-title" style="font-size: 1.45rem;" data-i18n="credentialsTitle">🎓 المؤهل الدراسي والشهادات</h2>
                 <div class="timeline-node" style="margin-bottom: 1.4rem;">
                     <h4>بكالوريوس نظم المعلومات الإدارية (MIS)</h4>
                     <div class="timeline-sub">المعهد العالي للعلوم التجارية بالمحلة الكبرى</div>
@@ -356,8 +357,8 @@
     <!-- Footer -->
     <footer id="contact">
         <div class="container">
-            <h2 style="color: #fff; font-size: 1.65rem;">جاهز للمشاركة في بناء مشاريعكم القادمة</h2>
-            <p style="color: var(--text-dim); margin-top: 0.4rem;">كفر الزيات، محافظة الغربية، مصر — متاح للعمل الحضوري أو عن بُعد (Remote)</p>
+            <h2 style="color: #fff; font-size: 1.65rem;" data-i18n="footerTitle">جاهز للمشاركة في بناء مشاريعكم القادمة</h2>
+            <p style="color: var(--text-dim); margin-top: 0.4rem;" data-i18n="footerLocation">كفر الزيات، محافظة الغربية، مصر — متاح للعمل الحضوري أو عن بُعد (Remote)</p>
             <div class="contact-pills">
                 <a href="tel:+201207120117" class="contact-pill">📞 01207120117</a>
                 <a href="https://wa.me/201207120117" target="_blank" rel="noopener noreferrer" class="contact-pill">💬 واتساب مباشر</a>
