@@ -84,9 +84,9 @@ const PROJECTS = [
         liveUrl: 'https://bassam-adel.github.io/MEC-WebSite/',
         coverFit: 'cover',
         images: [
-            { src: 'assets/projects/mec-website-factions.png', caption: 'بطاقة الفصائل العربية المميزة من الموقع' },
-            { src: 'assets/projects/mec-website-maps.png', caption: 'بطاقة الخرائط القتالية من الموقع' },
-            { src: 'assets/projects/mec-website-balance.png', caption: 'بطاقة تحسين توازن اللعب من الموقع' }
+            { src: 'assets/projects/mec-website.png', caption: 'لقطة لموقع مود صراع الشرق الأوسط 3' },
+            { src: 'assets/projects/mec-launcher.png', caption: 'واجهة لانشر المود وعرض اللاعبين والرتب العسكرية' },
+            { src: 'assets/projects/mec-mode.png', caption: 'شاشة تحميل مود صراع الشرق الأوسط 3' }
         ],
         features: [
             'تطبيق سطح مكتب WPF متكامل لعرض السيرفرات واللاعبين المتصلين لحظياً',
