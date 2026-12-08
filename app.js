@@ -56,6 +56,26 @@ const PROJECTS = [
         ]
     },
     {
+        id: 'hics-portal',
+        title: 'موقع المعهد العالي للعلوم التجارية بالمحلة الكبرى',
+        category: ['web'],
+        badge: 'Academic Portal',
+        summary: 'المساهمة في تطوير وإدارة البنية التقنية والموقع الرسمي للمعهد وتوفير بوابات الخدمات الرقمية والنتائج للطلاب.',
+        tech: ['Web Engineering', 'IT Infrastructure', 'Student Results Portal', 'Responsive UI'],
+        liveUrl: 'https://hics.edu.eg/',
+        previewUrl: 'https://hics.edu.eg/',
+        coverFit: 'cover',
+        images: [
+            { src: 'assets/projects/hics-website.png', caption: 'الواجهة الرئيسية للبوابة الرسمية للمعهد' }
+        ],
+        features: [
+            'تنظيم الأقسام الأكاديمية وشؤون الطلاب والخريجين ووحدة ضمان الجودة',
+            'إتاحة بوابة البحث عن النتائج والخدمات الإلكترونية للطلاب',
+            'دعم تعدد اللغات والوضع الليلي والنهاري لسهولة التصفح',
+            'إدارة الشبكات والبنية التحتية التقنية بالمعهد'
+        ]
+    },
+    {
         id: 'al-ekhlas-medical',
         title: 'نظام إدارة مجمع الإخلاص الطبي (Al-Ekhlas ERP)',
         category: ['systems', 'decode'],
@@ -193,26 +213,6 @@ const PROJECTS = [
             'نظام رتب عسكرية ونقاط خبرة (XP) وقائمة أصدقاء عبر Firebase Realtime',
             'آلية تحديث تلقائي لملفات اللعبة واللانشر بضغطة زر',
             'موقع تعريفي تفاعلي لاستعراض المميزات وسجل الإصدارات والتحميل'
-        ]
-    },
-    {
-        id: 'hics-portal',
-        title: 'موقع المعهد العالي للعلوم التجارية بالمحلة الكبرى',
-        category: ['web'],
-        badge: 'Academic Portal',
-        summary: 'المساهمة في تطوير وإدارة البنية التقنية والموقع الرسمي للمعهد وتوفير بوابات الخدمات الرقمية والنتائج للطلاب.',
-        tech: ['Web Engineering', 'IT Infrastructure', 'Student Results Portal', 'Responsive UI'],
-        liveUrl: 'https://hics.edu.eg/',
-        previewUrl: 'https://hics.edu.eg/',
-        coverFit: 'cover',
-        images: [
-            { src: 'assets/projects/hics-website.png', caption: 'الواجهة الرئيسية للبوابة الرسمية للمعهد' }
-        ],
-        features: [
-            'تنظيم الأقسام الأكاديمية وشؤون الطلاب والخريجين ووحدة ضمان الجودة',
-            'إتاحة بوابة البحث عن النتائج والخدمات الإلكترونية للطلاب',
-            'دعم تعدد اللغات والوضع الليلي والنهاري لسهولة التصفح',
-            'إدارة الشبكات والبنية التحتية التقنية بالمعهد'
         ]
     },
     {
