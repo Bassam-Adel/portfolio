@@ -477,6 +477,17 @@ section {
     font-weight: 700;
 }
 
+.profile-degree {
+    align-items: center;
+    gap: 4px !important;
+    font-size: 0.76rem;
+    white-space: nowrap;
+}
+
+.profile-degree strong {
+    white-space: nowrap;
+}
+
 .about-content {
     background: var(--bg-surface);
     border: 1px solid var(--border-neon);
