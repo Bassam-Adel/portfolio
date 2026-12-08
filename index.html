@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بسام عادل فتوح | مطور برمجيات وذكاء اصطناعي ومؤثرات بصرية VFX</title>
+    <meta name="description"
+        content="البورتفوليو الرسمي للمهندس بسام عادل فتوح — مطور برمجيات Full-Stack و .NET و Python وحلول الذكاء الاصطناعي والمؤثرات البصرية VFX، مؤسس منصة DeCode." />
+    <link rel="icon" type="image/png" href="assets/brand/decode-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <canvas id="vfx-canvas"></canvas>
+    <div class="cursor-aura" id="cursor-aura"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="brand">
+            <img src="assets/brand/decode-logo.png" alt="DeCode Logo" class="brand-logo" />
+            <span class="brand-pulse"></span>
+            <span>BASSAM ADEL // AI &amp; VFX</span>
+        </a>
+
+        <div class="nav-actions">
+            <button class="nav-cv-btn" onclick="openCvModal()">📄 السيرة الذاتية PDF</button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="القائمة">☰</button>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">نبذة عني</a></li>
+            <li><a href="#portfolio">معرض الأعمال</a></li>
+            <li><a href="#skills">المهارات</a></li>
+            <li><a href="#experience">الخبرات</a></li>
+            <li><a href="#credentials">الشهادات</a></li>
+            <li><a href="#contact">تواصل معي</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero container">
+        <div class="holo-badge">⚡ متاح للانضمام لفرق تطوير البرمجيات وحلول الذكاء الاصطناعي</div>
+        <h1>بسام عادل فتوح <br><span class="vfx-gradient-text">مطور برمجيات وذكاء اصطناعي ومؤثرات بصرية</span></h1>
+        <div class="hero-roles">AI Agents &amp; LLM Integration • Full-Stack Web &amp; .NET / Python Desktop • VFX &amp; Motion Design</div>
+        <p>
+            مطور برمجيات متخصص في بناء الأنظمة المتكاملة (Web, Desktop ERP/POS, Electron, AI Bots) ودمج تقنيات
+            الذكاء الاصطناعي لتسريع الإنتاج ورفع الكفاءة، مع خبرة عملية في إدارة البنية التقنية وإنتاج المؤثرات البصرية.
+        </p>
+        <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-neon">🚀 استكشف معرض الأعمال</a>
+            <button onclick="openCvModal()" class="btn btn-glass">📄 عرض وحفظ السيرة الذاتية PDF</button>
+            <a href="https://wa.me/201207120117" target="_blank" rel="noopener noreferrer" class="btn btn-glass">💬 تواصل واتساب</a>
+        </div>
+
+        <div class="stats-strip">
+            <div class="stat-card">
+                <div class="stat-num">+14</div>
+                <div class="stat-label">مشروعاً ونظاماً برمجياً منفذاً</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">AI &amp; LLM</div>
+                <div class="stat-label">بناء الوكلاء الأذكياء وربط APIs</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">.NET &amp; Web</div>
+                <div class="stat-label">أنظمة ERP/POS وتطبيقات Full-Stack</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">VFX &amp; UI</div>
+                <div class="stat-label">مؤثرات بصرية وتجربة مستخدم راقية</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="container">
+        <div class="section-header">
+            <h2 class="section-title">👨‍💻 نبذة عني (About Me)</h2>
+            <p class="section-sub">الجمع بين الهندسة البرمجية المتينة، أدوات الذكاء الاصطناعي الحديثة، والإخراج البصري الاحترافي.</p>
+        </div>
+
+        <div class="about-grid">
+            <aside class="profile-card">
+                <div class="avatar-frame">
+                    <div class="avatar-inner">
+                        <img id="profile-photo" src="assets/profile.jpg" alt="بسام عادل فتوح" class="hidden" />
+                        <span id="profile-fallback" class="avatar-fallback">BA</span>
+                    </div>
+                </div>
+                <h3>بسام عادل فتوح</h3>
+                <div class="profile-role">Software &amp; AI Developer • DeCode Founder</div>
+                <ul class="profile-meta-list">
+                    <li><span>📍 الموقع</span><strong>المحلة الكبرى، مصر</strong></li>
+                    <li><span>💼 نظام العمل</span><strong>حضوري أو عن بُعد (Remote)</strong></li>
+                    <li><span>🎓 المؤهل</span><strong>بكالوريوس نظم المعلومات (MIS)</strong></li>
+                    <li><span>🛡️ التجنيد</span><strong>أدى الخدمة العسكرية بالكامل ✅</strong></li>
+                    <li><span>🗣️ اللغات</span><strong>العربية (أم) • الإنجليزية (جيد جداً)</strong></li>
+                </ul>
+            </aside>
+
+            <div class="about-content">
+                <div class="about-lead">
+                    <p>
+                        أنا <strong>بسام عادل فتوح</strong>، خريج نظم المعلومات الإدارية ومؤسس منصة <strong>DeCode</strong> للحلول البرمجية والتدريب التقني.
+                        بدأت رحلتي من عالم التصميم والمؤثرات البصرية، ثم توسعت لبناء تطبيقات سطح المكتب الاحترافية، مواقع الويب التفاعلية، وأنظمة الشركات (ERP/POS) وبوتات الذكاء الاصطناعي.
+                    </p>
+                    <p>
+                        أعتمد في عملي على منهجية حديثة تجمع بين كتابة كود نظيف قابل للتوسع وتوظيف أدوات الذكاء الاصطناعي المتقدمة (مثل Claude Code و Cursor و LLM APIs) لتسليم منتجات متكاملة من الفكرة حتى الإطلاق بأعلى جودة بصرية وتقنية.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-item">
+                        <h4>⚡ أنظمة إنتاجية حقيقية</h4>
+                        <p>تطوير برامج تعمل فعلياً في العيادات، المحلات، والمؤسسات التعليمية بتقنيات .NET و Python و Electron.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4>🤖 أتمتة وذكاء اصطناعي</h4>
+                        <p>بناء بوتات تيليجرام تعليمية، أنظمة صوتية TTS، ومساعدين أذكياء لتحليل الملفات والرد الآلي.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4>🎨 لمسة VFX وتجربة مستخدم</h4>
+                        <p>تصميم واجهات تفاعلية جذابة (Glassmorphism, 3D, Canvas VFX) تمنح كل منتج طابعاً فريداً.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="container">
+        <div class="section-header">
+            <h2 class="section-title">💼 معرض الأعمال والمشاريع المنفذة</h2>
+            <p class="section-sub">اضغط على أي مشروع لاستعراض معرض الصور الكامل والتفاصيل التقنية أو المعاينة الحية.</p>
+        </div>
+
+        <div class="filter-tabs" id="filter-tabs"></div>
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="container">
+        <div class="section-header">
+            <h2 class="section-title">⚡ المهارات التقنية وأدوات الذكاء الاصطناعي</h2>
+            <p class="section-sub">مجموعة متكاملة من تقنيات تطوير الويب، سطح المكتب، الذكاء الاصطناعي، والإنتاج البصري.</p>
+        </div>
+
+        <div class="skills-matrix">
+            <div class="skill-panel">
+                <h3>🤖 الذكاء الاصطناعي (AI &amp; Agents)</h3>
+                <div class="skill-chips">
+                    <span class="skill-chip">Claude Code</span>
+                    <span class="skill-chip">Cursor AI</span>
+                    <span class="skill-chip">Cline &amp; Roo Code</span>
+                    <span class="skill-chip">LLM APIs Integration</span>
+                    <span class="skill-chip">Telegram Bots (Grammy)</span>
+                    <span class="skill-chip">Edge-TTS &amp; Voice AI</span>
+                    <span class="skill-chip">Prompt Engineering</span>
+                </div>
+            </div>
+
+            <div class="skill-panel">
+                <h3>🌐 تطوير الويب وقواعد البيانات</h3>
+                <div class="skill-chips">
+                    <span class="skill-chip">HTML5 / CSS3</span>
+                    <span class="skill-chip">JavaScript / TypeScript</span>
+                    <span class="skill-chip">React &amp; Vite</span>
+                    <span class="skill-chip">Node.js / Express</span>
+                    <span class="skill-chip">Prisma &amp; Sequelize</span>
+                    <span class="skill-chip">PostgreSQL / Supabase</span>
+                    <span class="skill-chip">Firebase &amp; SQLite</span>
+                </div>
+            </div>
+
+            <div class="skill-panel">
+                <h3>💻 تطبيقات سطح المكتب والأنظمة</h3>
+                <div class="skill-chips">
+                    <span class="skill-chip">C# / .NET 8 &amp; 10</span>
+                    <span class="skill-chip">WPF / MVVM</span>
+                    <span class="skill-chip">ASP.NET Core Web API</span>
+                    <span class="skill-chip">Python / PyQt5</span>
+                    <span class="skill-chip">Electron Desktop</span>
+                    <span class="skill-chip">Chrome Extensions</span>
+                    <span class="skill-chip">C++ &amp; Git / GitHub</span>
+                </div>
+            </div>
+
+            <div class="skill-panel">
+                <h3>🎬 المؤثرات البصرية والجرافيك (VFX)</h3>
+                <div class="skill-chips">
+                    <span class="skill-chip">Adobe After Effects</span>
+                    <span class="skill-chip">Adobe Premiere Pro</span>
+                    <span class="skill-chip">Adobe Photoshop</span>
+                    <span class="skill-chip">VFX Compositing</span>
+                    <span class="skill-chip">Motion &amp; Social Reels</span>
+                    <span class="skill-chip">Brand Identity UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Credentials -->
+    <section id="experience" class="container">
+        <div class="split-grid">
+            <div class="glass-box">
+                <h2 class="section-title" style="font-size: 1.45rem;">🏢 الخبرات العملية</h2>
+                <div class="timeline-node">
+                    <h4>مؤسس ومطور برمجيات وحلول AI — دي كود (DeCode)</h4>
+                    <div class="timeline-sub">شركة برمجيات وتصميم وتدريب | مستمر</div>
+                    <p>قيادة تطوير مواقع الويب، تطبيقات سطح المكتب (ERP/POS/Medical)، أنظمة الأتمتة والذكاء الاصطناعي، وإنتاج الحملات الإعلانية والمؤثرات البصرية.</p>
+                </div>
+
+                <div class="timeline-node">
+                    <h4>مدير تكنولوجيا المعلومات (IT Manager)</h4>
+                    <div class="timeline-sub">المعهد العالي للعلوم التجارية بالمحلة الكبرى | لمدة سنة</div>
+                    <p>إدارة البنية التحتية التقنية والشبكات، والمساهمة في تطوير الموقع الرسمي للمعهد (hics.edu.eg) والخدمات الرقمية ونتائج الطلاب.</p>
+                </div>
+
+                <div class="timeline-node">
+                    <h4>مصمم جرافيك ومونتاج (Graphic &amp; Motion Designer)</h4>
+                    <div class="timeline-sub">Mohsen Agency — المحلة الكبرى | لمدة سنتين</div>
+                    <p>تصميم الهويات البصرية، إعلانات السوشيال ميديا، وتحرير الفيديوهات الترويجية والمؤثرات البصرية للعلامات التجارية.</p>
+                </div>
+            </div>
+
+            <div class="glass-box" id="credentials">
+                <h2 class="section-title" style="font-size: 1.45rem;">🎓 المؤهل الدراسي والشهادات</h2>
+                <div class="timeline-node" style="margin-bottom: 1.4rem;">
+                    <h4>بكالوريوس نظم المعلومات الإدارية (MIS)</h4>
+                    <div class="timeline-sub">المعهد العالي للعلوم التجارية بالمحلة الكبرى</div>
+                    <p>الموقف من التجنيد: <strong>تم أداء الخدمة العسكرية بالكامل</strong>.</p>
+                </div>
+
+                <h3 style="font-size: 1.05rem; color: var(--cyan); margin-bottom: 0.4rem;">📜 الشهادات التدريبية المعتمدة:</h3>
+                <div class="certs-grid" id="certs-grid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Case Study & Lightbox Modal -->
+    <div class="modal-backdrop" id="case-modal" onclick="closeCaseModal()">
+        <div class="modal-window tall" onclick="event.stopPropagation()">
+            <div class="modal-topbar">
+                <span class="modal-title" id="case-title">تفاصيل المشروع</span>
+                <div class="modal-controls">
+                    <button class="action-btn action-preview" onclick="closeCaseModal()">✖ إغلاق</button>
+                </div>
+            </div>
+            <div class="modal-body-scroll">
+                <div class="gallery-stage" id="gallery-stage"></div>
+                <div id="gallery-caption" style="text-align:center; color:var(--cyan); font-size:0.86rem; font-weight:700; margin-bottom:0.8rem;"></div>
+                <div class="gallery-thumbs" id="gallery-thumbs"></div>
+
+                <p id="case-summary" style="color:#e2e8f0; font-size:0.98rem; margin-bottom:0.9rem;"></p>
+                <div class="tech-tags" id="case-tags"></div>
+                <h4 style="color:var(--cyan); margin-top:0.8rem; font-size:0.98rem;">✨ أبرز المميزات والهندسة البرمجية:</h4>
+                <ul class="case-features" id="case-features"></ul>
+                <div id="case-actions" style="display:flex; gap:0.8rem; flex-wrap:wrap; margin-top:1rem;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Preview Modal -->
+    <div class="modal-backdrop" id="cert-modal" onclick="closeCertModal()">
+        <div class="modal-window" style="max-width:740px;" onclick="event.stopPropagation()">
+            <div class="modal-topbar">
+                <span class="modal-title" id="cert-modal-title">تفاصيل الشهادة</span>
+                <div class="modal-controls">
+                    <button class="action-btn action-preview" onclick="closeCertModal()">✖ إغلاق</button>
+                </div>
+            </div>
+            <div class="modal-body-scroll" id="cert-modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Live Website Preview Modal -->
+    <div class="modal-backdrop" id="preview-modal" onclick="closePreview()">
+        <div class="modal-window tall" onclick="event.stopPropagation()">
+            <div class="modal-topbar">
+                <span class="modal-title" id="modal-title">معاينة المشروع</span>
+                <div class="modal-controls">
+                    <a id="modal-external" href="#" target="_blank" rel="noopener noreferrer" class="action-btn action-live">🔗 فتح في تبويب جديد</a>
+                    <button class="action-btn action-preview" onclick="closePreview()">✖ إغلاق</button>
+                </div>
+            </div>
+            <div style="padding:0.45rem 1.2rem; background:#0b1326; color:var(--text-dim); font-size:0.8rem; border-bottom:1px solid var(--border-subtle);">
+                ملاحظة: بعض المواقع تمنع العرض داخل إطار (Iframe) لأسباب أمنية — في حال عدم الظهور اضغط على «فتح في تبويب جديد».
+            </div>
+            <iframe id="modal-iframe" class="modal-iframe" src=""></iframe>
+        </div>
+    </div>
+
+    <!-- Printable / ATS-Friendly CV Modal -->
+    <div class="modal-backdrop" id="cv-modal" onclick="closeCvModal()">
+        <div class="modal-window tall" style="max-width:920px;" onclick="event.stopPropagation()">
+            <div class="modal-topbar">
+                <span class="modal-title">📄 السيرة الذاتية — جاهزة للطباعة أو الحفظ كـ PDF</span>
+                <div class="modal-controls">
+                    <button class="action-btn action-live" onclick="printCv()">🖨️ طباعة / حفظ PDF</button>
+                    <button class="action-btn action-preview" onclick="closeCvModal()">✖ إغلاق</button>
+                </div>
+            </div>
+            <div class="modal-body-scroll">
+                <div class="cv-sheet">
+                    <h1>بسام عادل فتوح (Bassam Adel Fattouh)</h1>
+                    <div class="cv-sub">Software &amp; AI Developer • .NET / Full-Stack Web / Python • VFX &amp; Motion Designer</div>
+                    <div class="cv-contact-line">
+                        <span>📞 01207120117</span>
+                        <span>📍 المحلة الكبرى، الغربية، مصر</span>
+                        <span>💻 github.com/BASSIYO2030</span>
+                        <span>🌐 decode-egypt.vercel.app</span>
+                        <span>🛡️ تم أداء الخدمة العسكرية بالكامل</span>
+                    </div>
+
+                    <h2>نبذة مهنية (Professional Summary)</h2>
+                    <p>مطور برمجيات وحلول ذكاء اصطناعي، مؤسس منصة DeCode، بخبرة عملية في بناء مواقع الويب التفاعلية، أنظمة إدارة الشركات والمجمعات الطبية (ERP/POS) بتقنيات C#/.NET و Python و Electron، ودمج نماذج اللغات الكبيرة (LLMs &amp; AI Agents) لتسريع العمل ورفع كفاءة المنتجات، إلى جانب خبرة قوية في الجرافيك والمؤثرات البصرية.</p>
+
+                    <h2>الخبرات العملية (Work Experience)</h2>
+                    <ul>
+                        <li><strong>مؤسس ومطور برمجيات وحلول AI — دي كود (DeCode) | مستمر:</strong> تطوير مواقع الويب، الأنظمة الطبية والإدارية (ERP/POS)، تطبيقات الأتمتة بالذكاء الاصطناعي، والحملات الإعلانية.</li>
+                        <li><strong>مدير تكنولوجيا المعلومات (IT Manager) — المعهد العالي للعلوم التجارية بالمحلة الكبرى | سنة:</strong> إدارة الشبكات والبنية التقنية والمساهمة في الموقع الرسمي (hics.edu.eg) وخدمات الطلاب.</li>
+                        <li><strong>مصمم جرافيك ومونتاج — Mohsen Agency | سنتان:</strong> تصميم الهويات البصرية والموشن جرافيك والمؤثرات البصرية للإعلانات.</li>
+                    </ul>
+
+                    <h2>أبرز المشاريع (Key Projects)</h2>
+                    <ul>
+                        <li><strong>نظام مجمع الإخلاص الطبي (Al-Ekhlas ERP):</strong> C#/.NET 10, WPF, ASP.NET Core API, JWT — استقبال، طوارئ، مخزون، تقارير مالية عبر الشبكة المحلية.</li>
+                        <li><strong>منصة DeCode والموقع الرسمي للدكتورة أسماء فؤاد:</strong> واجهات تفاعلية متكاملة، مشغل بودكاست، تحسين SEO، ولوحة تحكم Node.js/PostgreSQL.</li>
+                        <li><strong>منصة SocialPulse لأتمتة السوشيال ميديا:</strong> Electron, Express 5, WebSockets, Chrome Extension &amp; AI Responder.</li>
+                        <li><strong>برنامج RouterChef لإدارة الشبكات:</strong> C#/.NET 8 WPF, ARP/DNS Monitor, WFP Firewall, MikroTik Control.</li>
+                        <li><strong>بوت ذاكرلي الطلابي (@Bassiyobot) ونظام مسار التعليمي:</strong> TypeScript, Grammy, Prisma, Edge-TTS, React + Electron.</li>
+                        <li><strong>نظام المحلات Shop System POS ولانشر مود MEC:</strong> Python/PyQt5 POS و C#/WPF Launcher مع Firebase Realtime.</li>
+                    </ul>
+
+                    <h2>المهارات التقنية (Technical Skills)</h2>
+                    <p><strong>AI &amp; Automation:</strong> LLM APIs, Claude Code, Cursor, Prompt Engineering, Grammy Bots, Edge-TTS • <strong>Web:</strong> HTML5, CSS3, JS/TS, React, Node.js, Express, PostgreSQL, Supabase, Firebase • <strong>Desktop:</strong> C# (.NET 8/10, WPF, ASP.NET Core), Python (PyQt5), Electron, C++ • <strong>VFX:</strong> After Effects, Premiere Pro, Photoshop.</p>
+
+                    <h2>المؤهل الدراسي والشهادات (Education &amp; Certifications)</h2>
+                    <ul>
+                        <li><strong>بكالوريوس نظم المعلومات الإدارية (MIS)</strong> — المعهد العالي للعلوم التجارية بالمحلة الكبرى.</li>
+                        <li>البرمجة بلغة C++ (المستوى 1، 2، 3) — منصة محمد أبو هدهود.</li>
+                        <li>تطوير واجهات الويب (HTML &amp; CSS) — منحة وزارة الاتصالات وتكنولوجيا المعلومات المصرية (MCIT).</li>
+                        <li>أساسيات التسويق الرقمي — Google Digital Garage.</li>
+                        <li>الرخصة الدولية لقيادة الحاسب الآلي (ICDL).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <h2 style="color: #fff; font-size: 1.65rem;">جاهز للمشاركة في بناء مشاريعكم القادمة</h2>
+            <p style="color: var(--text-dim); margin-top: 0.4rem;">المحلة الكبرى، محافظة الغربية، مصر — متاح للعمل الحضوري أو عن بُعد (Remote)</p>
+            <div class="contact-pills">
+                <a href="tel:+201207120117" class="contact-pill">📞 01207120117</a>
+                <a href="https://wa.me/201207120117" target="_blank" rel="noopener noreferrer" class="contact-pill">💬 واتساب مباشر</a>
+                <a href="https://github.com/BASSIYO2030" target="_blank" rel="noopener noreferrer" class="contact-pill">💻 GitHub: BASSIYO2030</a>
+                <a href="https://decode-egypt.vercel.app/" target="_blank" rel="noopener noreferrer" class="contact-pill">🌐 موقع DeCode</a>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-dim); opacity: 0.72;">© 2026 بسام عادل فتوح — جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
