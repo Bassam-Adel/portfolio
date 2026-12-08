@@ -14,7 +14,16 @@ const PROJECTS = [
             { src: 'assets/projects/decode-website-home.png', caption: 'الواجهة الرئيسية لموقع شركة DeCode' },
             { src: 'assets/projects/decode-website-about.png', caption: 'قسم من نحن في موقع DeCode' },
             { src: 'assets/projects/decode-website-services.png', caption: 'قسم الخدمات التي تقدمها شركة DeCode' },
-            { src: 'assets/projects/decode-website-portfolio.png', caption: 'معرض أعمال موقع شركة DeCode' }
+            { src: 'assets/projects/decode-website-portfolio.png', caption: 'معرض أعمال موقع شركة DeCode' },
+            { src: 'assets/projects/decode-website-tech-stack.png', caption: 'قسم التقنيات والأدوات المستخدمة في تطوير المشاريع' },
+            { src: 'assets/projects/decode-website-why-us.png', caption: 'قسم لماذا يختار العملاء DeCode' },
+            { src: 'assets/projects/decode-website-team.png', caption: 'قسم فريق DeCode' },
+            { src: 'assets/projects/decode-website-process.png', caption: 'مراحل العمل من الفكرة حتى الإطلاق' },
+            { src: 'assets/projects/decode-website-academy.png', caption: 'قسم أكاديمية DeCode التعليمية' },
+            { src: 'assets/projects/decode-website-testimonials.png', caption: 'آراء العملاء وتجاربهم مع DeCode' },
+            { src: 'assets/projects/decode-website-faq.png', caption: 'قسم الأسئلة الشائعة' },
+            { src: 'assets/projects/decode-website-calculator.png', caption: 'حاسبة تقدير تكلفة المشروعات' },
+            { src: 'assets/projects/decode-website-contact.png', caption: 'قسم معلومات التواصل ونموذج التواصل' }
         ],
         features: [
             'واجهة تفاعلية ثنائية اللغة (عربي / إنجليزي) بتصميم Dark Glassmorphism',
