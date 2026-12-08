@@ -354,7 +354,7 @@ const TRANSLATIONS = {
     ar: {
         navAbout: 'نبذة عني', navPortfolio: 'معرض الأعمال', navSkills: 'المهارات', navExperience: 'الخبرات',
         navCredentials: 'الشهادات', navContact: 'تواصل معي', navCv: '📄 السيرة الذاتية PDF',
-        heroTitle: 'مطور برمجيات ومصمم مؤثرات بصرية',
+        heroTitle: 'مطور ومبرمج ومصمم مؤثرات بصرية',
         heroText: 'مطور برمجيات متخصص في بناء الأنظمة المتكاملة (Web, Desktop ERP/POS, Electron) ودمج الحلول الذكية في التطبيقات، مع خبرة عملية في إدارة البنية التقنية وإنتاج المؤثرات البصرية وتصميم التجربة البصرية.',
         heroPortfolio: '🚀 استكشف معرض الأعمال', heroCv: '📄 عرض وحفظ السيرة الذاتية PDF', heroWhatsapp: '💬 تواصل واتساب',
         stat1: 'مشروعاً ونظاماً برمجياً منفذاً', stat2: 'بناء الوكلاء الأذكياء وربط APIs', stat3: 'أنظمة ERP/POS وتطبيقات Full-Stack', stat4: 'مؤثرات بصرية وتجربة مستخدم راقية',
@@ -380,7 +380,7 @@ const TRANSLATIONS = {
     en: {
         navAbout: 'About', navPortfolio: 'Portfolio', navSkills: 'Skills', navExperience: 'Experience',
         navCredentials: 'Credentials', navContact: 'Contact', navCv: '📄 CV PDF',
-        heroTitle: 'Software Developer & Visual Effects Designer',
+        heroTitle: 'Software Developer & Programmer • Visual Effects Designer',
         heroText: 'A software developer specializing in integrated systems (Web, Desktop ERP/POS, Electron) and smart application solutions, with practical experience in technical infrastructure, visual effects, and visual experience design.',
         heroPortfolio: '🚀 Explore Portfolio', heroCv: '📄 View & Save CV PDF', heroWhatsapp: '💬 WhatsApp',
         stat1: 'Delivered projects and software systems', stat2: 'AI agents and API integration', stat3: 'ERP/POS systems and Full-Stack apps', stat4: 'Visual effects and polished UX',
@@ -429,13 +429,13 @@ function setupLanguage() {
                 all: 'All Projects', ai: 'AI & Automation', systems: 'Desktop & ERP Systems',
                 web: 'Web Platforms', decode: 'DeCode Projects', vfx: 'Visual Effects'
             });
-            document.title = 'Bassam Adel Fattouh | Software Developer & VFX Designer';
+            document.title = 'Bassam Adel Fattouh | Software Developer & Programmer • VFX Designer';
         } else {
             Object.assign(FILTER_LABELS, {
                 all: 'جميع الأعمال', ai: 'الذكاء الاصطناعي AI', systems: 'أنظمة سطح المكتب و ERP',
                 web: 'مواقع ومنصات ويب', decode: 'منصات وأعمال DeCode', vfx: 'المؤثرات البصرية VFX'
             });
-            document.title = 'بسام عادل فتوح | مطور برمجيات ومصمم مؤثرات بصرية VFX';
+            document.title = 'بسام عادل فتوح | مطور ومبرمج ومصمم مؤثرات بصرية VFX';
         }
 
         renderFilters();
