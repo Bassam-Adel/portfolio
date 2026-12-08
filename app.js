@@ -40,7 +40,6 @@ const PROJECTS = [
         summary: 'منصة ثقافية وأدبية متكاملة تضم مجلة مقالات، سلايدر سينمائي ثلاثي الأبعاد، بوصلة قراءة، وصالون بودكاست بمشغل صوتي مدمج.',
         tech: ['Web Engineering', '3D UI/UX', 'Audio Player', 'SEO Optimization', 'DeCode x Pro4Egy'],
         liveUrl: 'https://www.dr-asmaa-fouad.com/',
-        previewUrl: 'https://www.dr-asmaa-fouad.com/',
         coverFit: 'cover',
         images: [
             { src: 'assets/projects/asmaa-01-hero.png', caption: 'الهيدر الفاخر والقوائم المنسدلة الذكية' },
