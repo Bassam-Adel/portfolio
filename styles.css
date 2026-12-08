@@ -376,12 +376,12 @@ section {
 }
 
 .avatar-frame {
-    width: 152px;
-    height: 152px;
+    width: 172px;
+    height: 172px;
     border-radius: 50%;
     padding: 4px;
     background: linear-gradient(135deg, var(--cyan), var(--indigo), var(--purple), var(--pink));
-    box-shadow: 0 0 32px rgba(56, 189, 248, 0.3);
+    box-shadow: 0 0 36px rgba(56, 189, 248, 0.35);
     margin-bottom: 1.15rem;
     position: relative;
 }
@@ -390,10 +390,10 @@ section {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: #091122;
+    background: radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.32), rgba(129, 140, 248, 0.16) 58%, #070d1b 94%);
     overflow: hidden;
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: center;
     position: relative;
 }
@@ -402,6 +402,7 @@ section {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
 }
 
 .avatar-fallback {
