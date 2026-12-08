@@ -75,6 +75,27 @@ const PROJECTS = [
         ]
     },
     {
+        id: 'mec-mod',
+        title: 'موقع ولانشر مود صراع الشرق الأوسط 3 (MEC)',
+        category: ['systems', 'web'],
+        badge: 'C# WPF & Web',
+        summary: 'منظومة متكاملة لمود لعبة Generals Zero Hour تشمل الموقع الرسمي وتطبيق Launcher احترافي بـ C# و WPF مع نظام رتب عسكرية وتحديث تلقائي.',
+        tech: ['C# / .NET / WPF', 'Firebase Realtime', 'Auto-Updater', 'GitHub Pages'],
+        liveUrl: 'https://bassam-adel.github.io/MEC-WebSite/',
+        coverFit: 'cover',
+        images: [
+            { src: 'assets/projects/mec-website-factions.png', caption: 'بطاقة الفصائل العربية المميزة من الموقع' },
+            { src: 'assets/projects/mec-website-maps.png', caption: 'بطاقة الخرائط القتالية من الموقع' },
+            { src: 'assets/projects/mec-website-balance.png', caption: 'بطاقة تحسين توازن اللعب من الموقع' }
+        ],
+        features: [
+            'تطبيق سطح مكتب WPF متكامل لعرض السيرفرات واللاعبين المتصلين لحظياً',
+            'نظام رتب عسكرية ونقاط خبرة (XP) وقائمة أصدقاء عبر Firebase Realtime',
+            'آلية تحديث تلقائي لملفات اللعبة واللانشر بضغطة زر',
+            'موقع تعريفي تفاعلي لاستعراض المميزات وسجل الإصدارات والتحميل'
+        ]
+    },
+    {
         id: 'al-ekhlas-medical',
         title: 'نظام إدارة مجمع الإخلاص الطبي (Al-Ekhlas ERP)',
         category: ['systems', 'decode'],
@@ -139,7 +160,6 @@ const PROJECTS = [
         summary: 'منصة تعليمية متكاملة (LMS) لإدارة الدورات التدريبية، الطلاب، الصلاحيات، الكوبونات، وبناء بورتفوليو عملي يؤهل لسوق العمل.',
         tech: ['React', 'Node.js / Express', 'Sequelize ORM', 'PostgreSQL / SQLite', 'JWT & RBAC'],
         liveUrl: 'https://decode-egypt.vercel.app/academy.html',
-        previewUrl: 'https://decode-egypt.vercel.app/academy.html',
         coverFit: 'cover',
         images: [
             { src: 'assets/projects/decode-academy-banner.jpg', caption: 'البانر الرسمي لحملات وبرامج أكاديمية دي كود' },
@@ -160,7 +180,6 @@ const PROJECTS = [
         summary: 'نظام تعليمي وإداري هجين يعمل كمنصة ويب وتطبيق سطح مكتب Electron لإدارة المحتوى والطلاب والتراخيص مع مزامنة سحابية.',
         tech: ['React + Vite', 'Electron Desktop', 'Supabase / Firebase', 'Hardware License Lock'],
         liveUrl: 'https://decode-egypt.vercel.app/edu-system.html',
-        previewUrl: 'https://decode-egypt.vercel.app/edu-system.html',
         coverFit: 'contain',
         images: [
             { src: 'assets/projects/masar-logo.png', caption: 'شعار منظومة مسار التعليمية وتطبيق سطح المكتب' },
@@ -190,28 +209,6 @@ const PROJECTS = [
             'قراءة ومعالجة ملفات المحاضرات (DOCX / Mammoth) وتوليد ملخصات ذكية',
             'تحويل المحاضرات والشروحات إلى ملفات صوتية MP3 عبر Edge-TTS و FFmpeg',
             'لوحة تحكم إدارية عبر Telegram لإضافة المواد، الشيتات، والإشعارات الجماعية'
-        ]
-    },
-    {
-        id: 'mec-mod',
-        title: 'موقع ولانشر مود صراع الشرق الأوسط 3 (MEC)',
-        category: ['systems', 'web'],
-        badge: 'C# WPF & Web',
-        summary: 'منظومة متكاملة لمود لعبة Generals Zero Hour تشمل الموقع الرسمي وتطبيق Launcher احترافي بـ C# و WPF مع نظام رتب عسكرية وتحديث تلقائي.',
-        tech: ['C# / .NET / WPF', 'Firebase Realtime', 'Auto-Updater', 'GitHub Pages'],
-        liveUrl: 'https://bassam-adel.github.io/MEC-WebSite/',
-        previewUrl: 'https://bassam-adel.github.io/MEC-WebSite/',
-        coverFit: 'cover',
-        images: [
-            { src: 'assets/projects/mec-launcher.png', caption: 'واجهة لانشر سطح المكتب ونظام الرتب العسكرية والأصدقاء' },
-            { src: 'assets/projects/mec-website.png', caption: 'الموقع الرسمي لمود صراع الشرق الأوسط 3' },
-            { src: 'assets/projects/mec-mode.png', caption: 'شاشة التحميل والهوية البصرية داخل المود' }
-        ],
-        features: [
-            'تطبيق سطح مكتب WPF متكامل لعرض السيرفرات واللاعبين المتصلين لحظياً',
-            'نظام رتب عسكرية ونقاط خبرة (XP) وقائمة أصدقاء عبر Firebase Realtime',
-            'آلية تحديث تلقائي لملفات اللعبة واللانشر بضغطة زر',
-            'موقع تعريفي تفاعلي لاستعراض المميزات وسجل الإصدارات والتحميل'
         ]
     },
     {
@@ -284,7 +281,7 @@ const PROJECTS = [
             'تصميم الهويات البصرية وبوسترات السوشيال ميديا باحترافية',
             'توظيف أدوات الذكاء الاصطناعي لتوليد المؤثرات الصوتية والبصرية'
         ]
-    }
+    },
 ];
 
 const CERTIFICATES = [
@@ -413,7 +410,7 @@ const TRANSLATIONS = {
         metaWorkLabel: '💼 Work Mode', metaWork: 'On-site or Remote',
         metaDegreeLabel: '🎓 Degree', metaDegree: 'Bachelor of Management Information Systems (MIS)',
         metaLanguagesLabel: '🗣️ Languages', metaLanguages: 'Arabic (Native) • English (Very Good)',
-        portfolioTitle: '💼 Portfolio & Projects', portfolioSub: 'Click any project to explore its full gallery, technical details, or live preview.',
+        portfolioTitle: '💼 Portfolio & Projects', portfolioSub: 'Click any project to explore its full gallery, technical details, or project links.',
         skillsTitle: '⚡ Technical Skills & Development Tools', skillsSub: 'A complete set of skills across web, desktop, software development, and visual production.',
         experienceTitle: '🏢 Professional Experience', credentialsTitle: '🎓 Education & Certifications',
         skillAi: '🤖 AI & Agents', skillWeb: '🌐 Web Development & Databases',
@@ -566,9 +563,6 @@ function renderProjects(filter) {
 
     grid.innerHTML = list.map((p, i) => {
         const tagsHtml = p.tech.map((t) => `<span class="tech-tag">${t}</span>`).join('');
-        const previewBtn = p.previewUrl
-            ? `<button class="action-btn action-preview" onclick="openPreview('${escapeAttr(p.title)}', '${p.previewUrl}')">👁 معاينة حية</button>`
-            : '';
         const liveBtn = p.liveUrl
             ? `<a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="action-btn action-live">🔗 فتح الرابط</a>`
             : '';
@@ -584,7 +578,6 @@ function renderProjects(filter) {
                         <button class="action-btn action-details" onclick="openProjectModal('${p.id}')">
                             🔍 التفاصيل${p.images.length ? ' والصور' : ''}
                         </button>
-                        ${previewBtn}
                         ${liveBtn}
                     </div>
                 </div>
@@ -633,9 +626,6 @@ function openProjectModal(projectId) {
 
     const actions = document.getElementById('case-actions');
     actions.innerHTML = '';
-    if (project.previewUrl) {
-        actions.innerHTML += `<button class="btn btn-glass" onclick="closeCaseModal(); openPreview('${escapeAttr(project.title)}', '${project.previewUrl}')">👁 معاينة حية داخل الصفحة</button>`;
-    }
     if (project.liveUrl) {
         actions.innerHTML += `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-neon">🔗 فتح المشروع في تبويب جديد</a>`;
     }
@@ -737,20 +727,6 @@ function closeCertModal() {
     document.getElementById('cert-modal').classList.remove('open');
 }
 
-// Live Website Preview Modal
-function openPreview(title, url) {
-    const modal = document.getElementById('preview-modal');
-    document.getElementById('modal-title').textContent = 'معاينة حية: ' + title;
-    document.getElementById('modal-iframe').src = url;
-    document.getElementById('modal-external').href = url;
-    modal.classList.add('open');
-}
-
-function closePreview() {
-    document.getElementById('preview-modal').classList.remove('open');
-    document.getElementById('modal-iframe').src = '';
-}
-
 // Printable CV Modal
 function openCvModal() {
     document.getElementById('cv-modal').classList.add('open');
@@ -784,7 +760,6 @@ function setupMobileMenu() {
 function setupKeyboardNav() {
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
-            closePreview();
             closeCaseModal();
             closeCertModal();
             closeCvModal();

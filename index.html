@@ -278,23 +278,6 @@
         </div>
     </div>
 
-    <!-- Live Website Preview Modal -->
-    <div class="modal-backdrop" id="preview-modal" onclick="closePreview()">
-        <div class="modal-window tall" onclick="event.stopPropagation()">
-            <div class="modal-topbar">
-                <span class="modal-title" id="modal-title">معاينة المشروع</span>
-                <div class="modal-controls">
-                    <a id="modal-external" href="#" target="_blank" rel="noopener noreferrer" class="action-btn action-live">🔗 فتح في تبويب جديد</a>
-                    <button class="action-btn action-preview" onclick="closePreview()">✖ إغلاق</button>
-                </div>
-            </div>
-            <div style="padding:0.45rem 1.2rem; background:#0b1326; color:var(--text-dim); font-size:0.8rem; border-bottom:1px solid var(--border-subtle);">
-                ملاحظة: بعض المواقع تمنع العرض داخل إطار (Iframe) لأسباب أمنية — في حال عدم الظهور اضغط على «فتح في تبويب جديد».
-            </div>
-            <iframe id="modal-iframe" class="modal-iframe" src=""></iframe>
-        </div>
-    </div>
-
     <!-- Printable / ATS-Friendly CV Modal -->
     <div class="modal-backdrop" id="cv-modal" onclick="closeCvModal()">
         <div class="modal-window tall" style="max-width:920px;" onclick="event.stopPropagation()">
