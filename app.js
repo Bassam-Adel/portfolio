@@ -63,7 +63,6 @@ const PROJECTS = [
         summary: 'المساهمة في تطوير وإدارة البنية التقنية والموقع الرسمي للمعهد وتوفير بوابات الخدمات الرقمية والنتائج للطلاب.',
         tech: ['Web Engineering', 'IT Infrastructure', 'Student Results Portal', 'Responsive UI'],
         liveUrl: 'https://hics.edu.eg/',
-        previewUrl: 'https://hics.edu.eg/',
         coverFit: 'cover',
         images: [
             { src: 'assets/projects/hics-website.png', caption: 'الواجهة الرئيسية للبوابة الرسمية للمعهد' }
@@ -347,6 +346,7 @@ let activeImageIndex = 0;
 
 document.addEventListener('DOMContentLoaded', () => {
     setupLanguage();
+    setupContentProtection();
     renderFilters();
     renderProjects('all');
     renderCertificates();
@@ -356,6 +356,24 @@ document.addEventListener('DOMContentLoaded', () => {
     setupParticles();
     setupKeyboardNav();
 });
+
+function setupContentProtection() {
+    document.addEventListener('contextmenu', (event) => event.preventDefault());
+    document.addEventListener('selectstart', (event) => event.preventDefault());
+    document.addEventListener('dragstart', (event) => event.preventDefault());
+    document.addEventListener('copy', (event) => event.preventDefault());
+    document.addEventListener('cut', (event) => event.preventDefault());
+
+    document.addEventListener('keydown', (event) => {
+        const key = event.key.toLowerCase();
+        const blockedShortcut =
+            event.key === 'F12' ||
+            ((event.ctrlKey || event.metaKey) && ['u', 's', 'p', 'a', 'c', 'x'].includes(key)) ||
+            ((event.ctrlKey || event.metaKey) && event.shiftKey && ['i', 'j', 'c'].includes(key));
+
+        if (blockedShortcut) event.preventDefault();
+    });
+}
 
 const TRANSLATIONS = {
     ar: {
